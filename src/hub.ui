@@ -1,6 +1,6 @@
 <interface>
 <object class="GtkWindow" id="window">
-  <property name="title">Roopantar · Desktop settings</property>
+  <property name="title">Roopantar · Public Beta</property>
   <property name="default-width">1020</property><property name="default-height">780</property>
   <property name="hide-on-close">1</property>
   <style><class name="hub"/></style>
@@ -13,7 +13,7 @@
         <child><object class="GtkImage"><property name="icon-name">applications-graphics-symbolic</property><property name="pixel-size">24</property></object></child>
         <child><object class="GtkLabel"><property name="label">Roopantar</property></object></child>
       </object></child>
-      <child><object class="GtkLabel"><property name="label">WORKSPACE</property><property name="xalign">0</property><style><class name="eyebrow"/></style></object></child>
+      <child><object class="GtkLabel"><property name="label">PUBLIC BETA  ·  0.7</property><property name="xalign">0</property><style><class name="eyebrow"/></style></object></child>
       <!--NAV-->
       <child><object class="GtkBox"><property name="vexpand">1</property></object></child>
       <child><object class="GtkLabel"><property name="label">SESSION_NAME</property><property name="xalign">0</property><style><class name="session"/></style></object></child>

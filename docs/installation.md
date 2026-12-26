@@ -5,6 +5,8 @@
 
 # 🐧 Installation and compatibility
 
+**Public beta.** Check the [desktop support matrix](#desktop-support) before applying a profile. Undo history ends when you close the hub.
+
 Run Roopantar as your normal user. You can try the app before adding a launcher. The standard installer refuses to run as root.
 
 ## 🚀 One-command install

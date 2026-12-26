@@ -1,6 +1,6 @@
 # Security policy
 
-This project currently has one documented release line, 0.7.x. Include your exact build, Linux distribution, desktop session and enabled Cargo features in a report.
+Roopantar 0.7.x is in public beta and under active development. Include your exact build, Linux distribution, desktop session and enabled Cargo features in a report.
 
 ## Reporting a concern
 

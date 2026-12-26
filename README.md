@@ -9,10 +9,16 @@
 
 <p align="center">
   <strong>See exactly which desktop settings will change before you apply a profile.</strong><br>
-  <a href="releases/v0.7.0.md">v0.7.0 · Carbon</a> &nbsp; · &nbsp; <a href="docs/installation.md">Install</a> &nbsp; · &nbsp; <a href="docs/media/roopantar-0.7.webm">Watch the 6-second demo</a> &nbsp; · &nbsp; <a href="LICENSE">MIT license</a>
+  <a href="releases/v0.7.0.md">v0.7.0 · Carbon · Public Beta</a> &nbsp; · &nbsp; <a href="docs/installation.md">Install</a> &nbsp; · &nbsp; <a href="docs/media/roopantar-0.7.webm">Watch the 6-second demo</a> &nbsp; · &nbsp; <a href="LICENSE">MIT license</a>
 </p>
 
 Roopantar brings appearance, panels, file-manager preferences and system tools into one Linux app. It detects the desktop you already use, offers compatible controls and leaves unsupported settings alone. The standard build works offline and starts no background service.
+
+> [!IMPORTANT]
+> **Public beta · Active development**
+> Roopantar has been tested on Fedora 44 with GNOME on Wayland. Other desktops have limited or simulated coverage. Review profile changes before applying them. Undo is available only while the hub stays open.
+>
+> [Report a bug](https://github.com/cyberhavik/Roopantar/issues/new) with your distribution, desktop version and steps to reproduce. For sensitive issues, follow the [security policy](SECURITY.md).
 
 ## 🚀 One-command install
 

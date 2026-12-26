@@ -14,6 +14,8 @@
     <text x="514" y="146" fill="#ff9e5a" font-size="27" font-family="Noto Sans Devanagari, sans-serif">रूपांतर</text>
     <text x="54" y="205" fill="#c1c5ce" font-size="24">Your desktop, one preference at a time.</text>
   </g>
+  <rect x="490" y="36" width="136" height="30" rx="15" fill="#30251e" stroke="#8e502e"/>
+  <text x="558" y="56" text-anchor="middle" font-family="DejaVu Sans,sans-serif" fill="#ffaf70" font-size="13" font-weight="bold" letter-spacing="1.4">PUBLIC BETA</text>
   <g fill="none" stroke="#8e502e" stroke-width="6" stroke-linecap="round">
     <path d="M655 129v12m14-24v36m14-63v90m14-109v128m14-95v62m14-85v108m14-72v36m14-26v16"/>
     <path d="M1000 119v32m14-51v70m14-96v122m14-107v92m14-58v24m14-40v56m14-38v20"/>

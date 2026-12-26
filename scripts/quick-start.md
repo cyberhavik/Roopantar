@@ -1,4 +1,4 @@
-# Roopantar 0.7.0 · Fedora 44 x86-64
+# Roopantar 0.7.0 Public Beta · Fedora 44 x86-64
 
 Open a terminal in this extracted folder. The GTK app needs an active graphical session and GTK 4. Run as your normal user.
 
