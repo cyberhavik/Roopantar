@@ -14,6 +14,16 @@
 
 Roopantar brings appearance, panels, file-manager preferences and system tools into one Linux app. It detects the desktop you already use, offers compatible controls and leaves unsupported settings alone. The standard build works offline and starts no background service.
 
+## 🚀 One-command install
+
+Run as your regular Linux user, without sudo. Then open **Roopantar** from your app menu.
+
+```sh
+curl -fsSL https://github.com/cyberhavik/Roopantar/releases/download/v0.7.0/bootstrap.sh | sh
+```
+
+The [installer](bootstrap.sh) verifies the archive’s SHA-256 checksum before extraction. Fedora 44 x86-64 uses the prebuilt app and needs GTK 4. Other Linux systems build locally and need Rust 1.70+, Cargo, a C linker and GTK 4 development libraries. No system packages or desktop preferences are changed.
+
 ## 🎬 A quick tour
 
 <p align="center">
@@ -24,7 +34,7 @@ Roopantar brings appearance, panels, file-manager preferences and system tools i
   <a href="docs/media/setup.png">Full-size screenshot</a> &nbsp; · &nbsp; <a href="docs/gallery.md">Screenshot gallery</a> &nbsp; · &nbsp; <a href="docs/media/roopantar-0.7.webm">Original WebM · 6.4 seconds</a>
 </p>
 
-## 🚀 Try it without installing
+## Try it without installing
 
 From the source directory, use a regular Linux account with Rust, Cargo, a linker and GTK 4 installed.
 

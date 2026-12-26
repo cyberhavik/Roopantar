@@ -7,6 +7,18 @@
 
 Run Roopantar as your normal user. You can try the app before adding a launcher. The standard installer refuses to run as root.
 
+## 🚀 One-command install
+
+Run as your regular Linux user, without sudo. Then open **Roopantar** from your app menu.
+
+```sh
+curl -fsSL https://github.com/cyberhavik/Roopantar/releases/download/v0.7.0/bootstrap.sh | sh
+```
+
+The [installer](../bootstrap.sh) verifies the archive’s SHA-256 checksum before extraction. Fedora 44 x86-64 uses the prebuilt app and needs GTK 4. Other Linux systems build locally and need Rust 1.70+, Cargo, a C linker and GTK 4 development libraries. No system packages or desktop preferences are changed.
+
+You’ll need curl, a POSIX shell, tar, gzip and sha256sum. The command runs a downloaded script. To inspect it first, open the installer link above or use the manual instructions below. Repeating the command updates the two user binaries and the menu entry.
+
 ## Choose a build
 
 | What you have | What to do |
