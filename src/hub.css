@@ -1,0 +1,109 @@
+/* Opaque charcoal surfaces. Motion runs on entry and interaction only. */
+.hub, .hub .main { background:#101113; color:#f5f5f6; font-family:sans-serif; font-size:14px; }
+.hub headerbar, .hub .rail { background:#16171a; color:#fafafa; }
+.hub .rail {padding:25px 13px 18px; border-right:1px solid #292a2e;}
+.hub .main {padding:24px 28px 16px;}
+.hub .brand {margin:0 12px 24px; font-weight:800; font-size:22px; letter-spacing:-.7px;}
+.hub .eyebrow, .hub .kicker {font-size:10px; letter-spacing:1.7px;font-weight:800;color:#9c9fa9;}
+.hub .eyebrow {margin:0 12px 10px;}
+.hub .session {font-size:12px;color:#adb0b9;margin:12px;}
+.hub .heading {font-size:30px;font-weight:800;letter-spacing:-.9px;color:#fafafa;}
+.hub .sub {color:#afb1ba;margin:5px 0 10px;}
+.hub .section {font-size:15px;font-weight:700;color:#f1f1f3;margin:15px 0 4px 2px;}
+.hub .row {background:#1b1c20;border:1px solid #292a2e;border-radius:12px;padding:11px 16px;}
+.hub .row:hover {background:#202125;border-color:#393b41;}
+.hub .item {font-weight:600;color:#f4f4f5;}
+.hub .detail, .hub .foot {color:#afb1ba;font-size:12px;}
+.hub .foot {margin:13px 0 0;}
+.hub .rail button, .hub .main button, .hub.tools button, .hub .shortcuts button {
+ background:#292a2f;color:#d9dadf;border:1px solid #35363b;border-radius:8px;
+ box-shadow:none;text-shadow:none;min-height:28px;padding:4px 12px;font-size:13px;font-weight:600;
+}
+.hub .rail button.nav {background:#16171a;border-color:#16171a;color:#b8bac4;padding:7px 11px;font-size:14px;font-weight:500;}
+.hub .rail button:hover, .hub .main button:hover, .hub.tools button:hover, .hub .shortcuts button:hover {background:#36383e;border-color:#45474f;color:#fff;}
+.hub .rail button.nav.active, .hub.tools button.active {background:#30251e;color:#ffac75;border-color:#493325;box-shadow:inset 3px 0 #ff904b;}
+.hub .main button.selected {background:#ff994f;border-color:#ff994f;color:#211306;font-weight:700;}
+.hub .main button.selected:hover {background:#ffb174;}
+.hub .brand image, .hub .kicker {color:#ff994f;}
+.hub .ready {color:#7cdbad;font-weight:600;font-size:13px;}
+.hub button:disabled {color:#797b84;background:#202125;border-color:#26272c;}
+.hub button:focus-visible {outline:2px solid #f2f2f3;outline-offset:1px;}
+.hub .hero {padding:20px 21px;border-radius:14px;border:1px solid #36383c;background:#1c1d21;margin:6px 0;}
+.hub .hero-title {font-size:26px;letter-spacing:-.6px;font-weight:800;color:#fff;}
+.hub .hero-note {font-size:13px;color:#bcbec7;}
+.hub .pulse {min-width:4px;border-radius:3px;background:#ff994f;}
+.hub.lagoon .pulse, .hub.lagoon .main button.selected {background:#66deca;border-color:#66deca;color:#0a2724;}
+.hub.lagoon .brand image, .hub.lagoon .kicker {color:#66deca;}
+.hub.lagoon button.active {background:#19312e;color:#84ecdc;border-color:#21514a;box-shadow:inset 3px 0 #66deca;}
+.hub.ember .pulse, .hub.ember .main button.selected {background:#bda0ff;border-color:#bda0ff;color:#201436;}
+.hub.ember .brand image, .hub.ember .kicker {color:#bda0ff;}
+.hub.ember button.active {background:#302742;color:#d3c0ff;border-color:#483760;box-shadow:inset 3px 0 #bda0ff;}
+.hub .main button.swatch {min-width:28px;min-height:28px;padding:0;margin:2px;border:none;border-radius:50%;color:#08161d;font-weight:900;}
+.hub .main button.swatch:hover {outline:2px solid #edf7ff;outline-offset:1px;}
+.hub .main button.blue {background:#6aaaff;}
+.hub .main button.teal {background:#49d3c7;}
+.hub .main button.green {background:#72d58c;}
+.hub .main button.yellow {background:#fbd26a;}
+.hub .main button.orange {background:#ff985b;}
+.hub .main button.red {background:#fc6969;}
+.hub .main button.pink {background:#f883ad;}
+.hub .main button.purple {background:#bd91ff;}
+.hub .main button.slate {background:#9aa8bd;}
+.hub .main button.theme {padding:5px;font-size:12px;border-radius:10px;margin-left:3px;}
+.hub .mini {background:#647088;border-radius:6px;padding:10px 14px 6px;}
+.hub .mini-rail {min-width:16px;min-height:32px;border-radius:4px 0 0 4px;background:#c9d6e8;}
+.hub .mini-pane {min-width:47px;border-radius:0 4px 4px 0;background:#f7faff;}
+.hub .default .mini-rail, .hub .dark .mini-rail {background:#192332;}
+.hub .dark .mini-pane {background:#354359;}
+.hub .dark.mini {background:#111113;}
+.hub .light.mini {background:#acc5e0;}
+.hub.compact .row {padding:5px 12px;border-radius:9px;}
+.hub.compact .rail button.nav {padding:3px 10px;}
+.hub.compact .section {margin:7px 0 2px;}
+.hub .shortcuts {padding:14px;}
+.hub .shortcuts button {border-radius:12px;padding:12px;background:#1b1c20;}
+.hub .shortcuts button:hover {color:#ff994f;}
+.hub.lagoon .shortcuts button:hover {color:#66deca;}
+.hub.ember .shortcuts button:hover {color:#bda0ff;}
+.hub.tools textview, .hub.tools text, .hub.tools list, .hub.tools entry {background:#191a1e;color:#f4f4f5;}
+.hub.tools row:hover {background:#292a2e;}
+.hub.tools row:selected {background:#443126;color:#ffc297;}
+.hub.tools separator {background:#34353a;}
+@keyframes rise { from {opacity:0;transform:translateY(11px);} to {opacity:1;transform:translateY(0);} }
+@keyframes strike { 0% {transform:scaleY(.1);} 58% {transform:scaleY(1.18);} 82% {transform:scaleY(.93);} 100% {transform:scaleY(1);} }
+@keyframes pop { 0% {transform:scale(.94);} 65% {transform:scale(1.02);} 100% {transform:scale(1);} }
+.hub.motion .arrive > * {animation:rise 215ms cubic-bezier(.19,.72,.25,1) both;}
+.hub.motion .arrive > :nth-child(2) {animation-delay:22ms;}
+.hub.motion .arrive > :nth-child(3) {animation-delay:44ms;}
+.hub.motion .arrive > :nth-child(4) {animation-delay:66ms;}
+.hub.motion .arrive > :nth-child(5) {animation-delay:88ms;}
+.hub.motion .arrive > :nth-child(n+6) {animation-delay:110ms;}
+.hub.motion .arrive .pulse {animation:strike 470ms ease-out both;}
+.hub.motion .shortcuts button {animation:rise 240ms ease-out backwards;}
+.hub.motion .rail button, .hub.motion .main button, .hub.motion .shortcuts button, .hub.motion.tools button,
+.hub.motion .row {transition:background-color 150ms ease,color 140ms ease,border-color 150ms ease,transform 170ms cubic-bezier(.2,.75,.24,1);}
+.hub.motion .rail button:hover {transform:translateX(3px);}
+.hub.motion .rail button.active image {animation:pop 230ms ease-out;}
+.hub.motion .main button:hover {transform:translateY(-1px);}
+.hub.motion .main button.swatch:hover {transform:scale(1.11);}
+.hub.motion .shortcuts button:hover {transform:translateY(-5px) scale(1.04);}
+.hub.motion .main button:active,.hub.motion .rail button:active,.hub.motion .shortcuts button:active {transform:scale(.95);}
+.hub.motion .arrive .pulse:nth-child(1) {animation-delay:25ms;}
+.hub.motion .arrive .pulse:nth-child(2) {animation-delay:50ms;}
+.hub.motion .arrive .pulse:nth-child(3) {animation-delay:75ms;}
+.hub.motion .arrive .pulse:nth-child(4) {animation-delay:100ms;}
+.hub.motion .arrive .pulse:nth-child(5) {animation-delay:125ms;}
+.hub.motion .arrive .pulse:nth-child(6) {animation-delay:150ms;}
+.hub.motion .arrive .pulse:nth-child(7) {animation-delay:175ms;}
+.hub.motion .arrive .pulse:nth-child(8) {animation-delay:200ms;}
+.hub.motion .arrive .pulse:nth-child(9) {animation-delay:225ms;}
+.hub.motion .arrive .pulse:nth-child(10) {animation-delay:250ms;}
+.hub.motion .arrive .pulse:nth-child(11) {animation-delay:275ms;}
+.hub.motion .arrive .pulse:nth-child(12) {animation-delay:300ms;}
+.hub.motion .arrive .pulse:nth-child(13) {animation-delay:325ms;}
+.hub.motion .arrive .pulse:nth-child(14) {animation-delay:350ms;}
+.hub.motion .shortcuts button:nth-child(2) {animation-delay:54ms;}
+.hub.motion .shortcuts button:nth-child(3) {animation-delay:81ms;}
+.hub.motion .shortcuts button:nth-child(4) {animation-delay:108ms;}
+.hub.motion .shortcuts button:nth-child(5) {animation-delay:135ms;}
+.hub.motion .shortcuts button:nth-child(6) {animation-delay:162ms;}

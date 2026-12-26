@@ -1,0 +1,200 @@
+<interface>
+  <object class="GtkWindow" id="window">
+    <style><class name="hub"/><class name="tools"/></style>
+    <property name="title">Roopantar for Linux</property>
+    <property name="default-width">900</property>
+    <property name="default-height">560</property>
+    <property name="hide-on-close">1</property>
+    <child>
+      <object class="GtkBox">
+        <child>
+          <object class="GtkBox">
+            <property name="orientation">vertical</property>
+            <property name="spacing">7</property>
+            <property name="width-request">162</property>
+            <property name="margin-start">14</property>
+            <property name="margin-end">14</property>
+            <property name="margin-top">14</property>
+            <property name="margin-bottom">14</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="label">Roopantar</property>
+                <property name="xalign">0</property>
+                <property name="margin-start">10</property>
+                <property name="margin-top">10</property>
+                <property name="margin-bottom">18</property>
+                <style>
+                  <class name="title-2" />
+                </style>
+              </object>
+            </child>
+            <child>
+              <object class="GtkButton" id="system">
+                <property name="label">System</property>
+                <style>
+                  <class name="flat" />
+                </style>
+              </object>
+            </child>
+            <child>
+              <object class="GtkButton" id="files">
+                <property name="label">Files</property>
+                <style>
+                  <class name="flat" />
+                </style>
+              </object>
+            </child>
+            <child>
+              <object class="GtkButton" id="search">
+                <property name="label">Search</property>
+                <style>
+                  <class name="flat" />
+                </style>
+              </object>
+            </child>
+            <child>
+              <object class="GtkButton" id="large">
+                <property name="label">Largest files</property>
+                <style>
+                  <class name="flat" />
+                </style>
+              </object>
+            </child>
+            <child>
+              <object class="GtkButton" id="tasks">
+                <property name="label">Processes</property>
+                <style>
+                  <class name="flat" />
+                </style>
+              </object>
+            </child>
+            <child>
+              <object class="GtkButton" id="network">
+                <property name="label">Network</property>
+                <style>
+                  <class name="flat" />
+                </style>
+              </object>
+            </child>
+            <child>
+              <object class="GtkLabel">
+                <property name="label">Linux   /   0.7</property>
+                <property name="vexpand">1</property>
+                <property name="valign">end</property>
+                <style>
+                  <class name="dim-label" />
+                </style>
+              </object>
+            </child>
+          </object>
+        </child>
+        <child>
+          <object class="GtkSeparator">
+            <property name="orientation">vertical</property>
+          </object>
+        </child>
+        <child>
+          <object class="GtkBox">
+            <property name="orientation">vertical</property>
+            <property name="spacing">14</property>
+            <property name="hexpand">1</property>
+            <property name="margin-start">22</property>
+            <property name="margin-end">22</property>
+            <property name="margin-top">22</property>
+            <property name="margin-bottom">22</property>
+            <child>
+              <object class="GtkBox">
+                <property name="spacing">8</property>
+                <child>
+                  <object class="GtkLabel" id="title">
+                    <property name="hexpand">1</property>
+                    <property name="xalign">0</property>
+                    <style>
+                      <class name="title-1" />
+                    </style>
+                  </object>
+                </child>
+                <child>
+                  <object class="GtkSpinner" id="spinner" />
+                </child>
+                <child>
+                  <object class="GtkButton" id="cancel">
+                    <property name="label">Cancel</property>
+                  </object>
+                </child>
+                <child>
+                  <object class="GtkButton" id="refresh">
+                    <property name="icon-name">view-refresh-symbolic</property>
+                    <property name="tooltip-text">Refresh</property>
+                  </object>
+                </child>
+              </object>
+            </child>
+            <child>
+              <object class="GtkBox" id="location">
+                <property name="spacing">6</property>
+                <child>
+                  <object class="GtkButton" id="home">
+                    <property name="icon-name">go-home-symbolic</property>
+                    <property name="tooltip-text">Home</property>
+                  </object>
+                </child>
+                <child>
+                  <object class="GtkButton" id="up">
+                    <property name="icon-name">go-up-symbolic</property>
+                    <property name="tooltip-text">Parent folder</property>
+                  </object>
+                </child>
+                <child>
+                  <object class="GtkEntry" id="path">
+                    <property name="hexpand">1</property>
+                  </object>
+                </child>
+              </object>
+            </child>
+            <child>
+              <object class="GtkEntry" id="query">
+                <property name="placeholder-text">Search names in this folder and subfolders, then press Return</property>
+              </object>
+            </child>
+            <child>
+              <object class="GtkScrolledWindow" id="folders">
+                <property name="vexpand">1</property>
+                <property name="has-frame">1</property>
+                <child>
+                  <object class="GtkListBox" id="list" />
+                </child>
+              </object>
+            </child>
+            <child>
+              <object class="GtkScrolledWindow" id="report">
+                <property name="vexpand">1</property>
+                <property name="has-frame">1</property>
+                <child>
+                  <object class="GtkTextView" id="output">
+                    <property name="editable">0</property>
+                    <property name="cursor-visible">0</property>
+                    <property name="monospace">1</property>
+                    <property name="top-margin">18</property>
+                    <property name="left-margin">16</property>
+                    <property name="right-margin">16</property>
+                    <property name="pixels-below-lines">5</property>
+                  </object>
+                </child>
+              </object>
+            </child>
+            <child>
+              <object class="GtkLabel" id="note">
+                <property name="xalign">0</property>
+                <property name="wrap">1</property>
+                <style>
+                  <class name="dim-label" />
+                </style>
+              </object>
+            </child>
+          </object>
+        </child>
+      </object>
+    </child>
+  </object>
+</interface>

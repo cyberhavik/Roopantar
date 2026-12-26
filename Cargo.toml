@@ -1,0 +1,25 @@
+[package]
+name = "roopantar"
+version = "0.7.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Linux desktop customization with a GTK 4 settings hub and read-only Rust utilities"
+readme = "README.md"
+default-run = "roopantar"
+
+[features]
+desktop = []
+online-setup = ["desktop"]
+
+[[bin]]
+name = "roopantar-desktop"
+path = "src/desktop.rs"
+required-features = ["desktop"]
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
+opt-level = "s"
+panic = "abort"

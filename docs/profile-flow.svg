@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="292" viewBox="0 0 1120 292" role="img" aria-labelledby="t d">
+<title id="t">How Roopantar applies a profile</title>
+<desc id="d">Detect the current desktop, compare supported values, review the differences and apply unchanged entries. Go back without writing or undo during the session.</desc>
+<rect width="1120" height="292" rx="20" fill="#121316"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="34" y="40" fill="#ffa465" font-size="15" letter-spacing="2.8" font-weight="bold">PROFILE REVIEW</text>
+<g fill="#1e2025" stroke="#393c43" stroke-width="1.5">
+<rect x="32" y="65" width="230" height="112" rx="14"/><rect x="307" y="65" width="230" height="112" rx="14"/><rect x="582" y="65" width="230" height="112" rx="14" stroke="#ff994f"/><rect x="857" y="65" width="230" height="112" rx="14"/>
+</g>
+<g fill="none" stroke="#ff994f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M270 121h28l-7-7m7 7-7 7M545 121h28l-7-7m7 7-7 7M820 121h28l-7-7m7 7-7 7"/>
+<path d="M698 178v25l-6-6m6 6 6-6M972 178v25l-6-6m6 6 6-6"/>
+</g>
+<g fill="#f6f6f7" font-size="21" font-weight="bold">
+<text x="52" y="103">01   Detect</text><text x="327" y="103">02   Compare</text><text x="602" y="103">03   Review</text><text x="877" y="103">04   Apply</text>
+</g>
+<g fill="#c1c5ce" font-size="16">
+<text x="52" y="133">Identify the desktop</text><text x="52" y="155">and available tools.</text>
+<text x="327" y="133">Skip locked and</text><text x="327" y="155">matching settings.</text>
+<text x="602" y="133">See the current and</text><text x="602" y="155">proposed values.</text>
+<text x="877" y="133">Recheck each value</text><text x="877" y="155">before writing.</text>
+<text x="34" y="232">Individual controls take effect immediately.</text>
+<text x="34" y="256">This flow applies to profile batches.</text>
+</g>
+<g fill="#ffac70" font-size="18" font-weight="bold" text-anchor="middle"><text x="698" y="231">Back</text><text x="972" y="231">Undo</text></g>
+<g fill="#c1c5ce" font-size="16" text-anchor="middle"><text x="698" y="256">Leave values alone</text><text x="972" y="256">During this session</text></g>
+</g></svg>

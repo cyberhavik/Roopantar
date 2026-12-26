@@ -1,0 +1,37 @@
+<interface>
+<object class="GtkWindow" id="window">
+  <property name="title">Roopantar · Desktop settings</property>
+  <property name="default-width">1020</property><property name="default-height">780</property>
+  <property name="hide-on-close">1</property>
+  <style><class name="hub"/></style>
+  <child><object class="GtkBox">
+    <child><object class="GtkBox">
+      <property name="orientation">vertical</property><property name="spacing">5</property>
+      <property name="width-request">198</property><style><class name="rail"/></style>
+      <child><object class="GtkBox">
+        <property name="spacing">10</property><style><class name="brand"/></style>
+        <child><object class="GtkImage"><property name="icon-name">applications-graphics-symbolic</property><property name="pixel-size">24</property></object></child>
+        <child><object class="GtkLabel"><property name="label">Roopantar</property></object></child>
+      </object></child>
+      <child><object class="GtkLabel"><property name="label">WORKSPACE</property><property name="xalign">0</property><style><class name="eyebrow"/></style></object></child>
+      <!--NAV-->
+      <child><object class="GtkBox"><property name="vexpand">1</property></object></child>
+      <child><object class="GtkLabel"><property name="label">SESSION_NAME</property><property name="xalign">0</property><style><class name="session"/></style></object></child>
+    </object></child>
+    <child><object class="GtkBox">
+      <property name="orientation">vertical</property><property name="hexpand">1</property>
+      <style><class name="main"/></style>
+      <child><object class="GtkBox"><property name="spacing">8</property>
+        <child><object class="GtkLabel" id="title"><property name="xalign">0</property><property name="hexpand">1</property><style><class name="heading"/></style></object></child>
+        <child><object class="GtkButton" id="undo"><property name="label">↶  Undo</property><style><class name="utility"/></style></object></child>
+        <child><object class="GtkButton" id="refresh"><property name="icon-name">view-refresh-symbolic</property><property name="tooltip-text">Read settings again</property><style><class name="utility"/></style></object></child>
+      </object></child>
+      <child><object class="GtkLabel" id="subtitle"><property name="xalign">0</property><property name="wrap">1</property><style><class name="sub"/></style></object></child>
+      <child><object class="GtkScrolledWindow" id="scroll"><property name="vexpand">1</property><property name="hscrollbar-policy">never</property>
+        <child><object class="GtkBox" id="container"><property name="orientation">vertical</property></object></child>
+      </object></child>
+      <child><object class="GtkLabel" id="note"><property name="wrap">1</property><property name="xalign">0</property><style><class name="foot"/></style></object></child>
+    </object></child>
+  </object></child>
+</object>
+</interface>
